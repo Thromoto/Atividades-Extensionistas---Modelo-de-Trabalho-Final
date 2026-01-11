@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Academia - Subjects</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>🎓 Academia</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li class="active"><a href="subjects.html">Subjects</a></li>
+        </ul>
+    </aside>
+
+    <main>
+
+        <div class="subjects-header">
+            <div>
+                <h1>Subjects</h1>
+                <p>Manage curriculum and assign teachers.</p>
+            </div>
+            <button class="primary" onclick="openSubjectModal()">＋ Add Subject</button>
+        </div>
+
+        <div class="subjects-grid" id="subjectsGrid"></div>
+
+        <!-- MODAL ADD / EDIT SUBJECT -->
+        <div id="subjectModal" class="modal">
+            <div class="modal-content">
+                <h3 id="subjectModalTitle">Add Subject</h3>
+                <input id="subName" placeholder="Subject name" />
+                <input id="subTeacher" placeholder="Teacher name" />
+                <button onclick="saveSubject()">Save</button>
+                <button onclick="closeSubjectModal()">Cancel</button>
+            </div>
+        </div>
+
+        <!-- MODAL DETAILS -->
+        <div id="detailsModal" class="modal">
+            <div class="modal-content">
+                <h3 id="detailsTitle"></h3>
+                <p id="detailsTeacher"></p>
+                <p id="detailsAvg"></p>
+                <h4>Students</h4>
+                <ul id="detailsStudents"></ul>
+                <button onclick="closeDetailsModal()">Close</button>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

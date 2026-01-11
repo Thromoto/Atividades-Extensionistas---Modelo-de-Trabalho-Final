@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8" />
+    <title>Academia - Students</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="layout">
+
+    <aside class="sidebar">
+        <h2>🎓 Academia</h2>
+        <ul>
+            <li><a href="index.html">Dashboard</a></li>
+            <li class="active"><a href="students.html">Students</a></li>
+            <li><a href="subjects.html">Subjects</a></li>
+        </ul>
+    </aside>
+
+    <main>
+        <div class="students-header">
+            <h1>Students</h1>
+            <button class="primary" onclick="openStudentModal()">＋ Add Student</button>
+        </div>
+
+        <table id="studentsTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Subject</th>
+                    <th>Grade</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Alunos carregados aqui -->
+            </tbody>
+        </table>
+
+        <!-- MODAL ADD/EDIT STUDENT -->
+        <div id="studentModal" class="modal">
+            <div class="modal-content">
+                <h3 id="studentModalTitle">Add Student</h3>
+                <input id="studentName" placeholder="Name" />
+                <input id="studentSubject" placeholder="Subject" />
+                <input id="studentGrade" type="number" min="0" max="10" step="0.1" placeholder="Grade" />
+                <button onclick="saveStudent()">Save</button>
+                <button onclick="closeStudentModal()">Cancel</button>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
